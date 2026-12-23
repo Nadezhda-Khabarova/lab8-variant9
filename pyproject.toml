@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "nkhabarova-book-catalog-221141"
+version = "0.1.0"
+description = "Educational book catalog: lab 8, variant 9"
+authors = ["Хабарова Надежда Николаевна"]
+readme = "README.md"
+packages = [{include = "book_catalog", from = "src"}]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<4.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=8,<10"
+flake8 = ">=7,<8"
+
+[build-system]
+requires = ["poetry-core>=2.0,<3.0"]
+build-backend = "poetry.core.masonry.api"
